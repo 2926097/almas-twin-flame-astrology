@@ -1,0 +1,42 @@
+name: C6 isolated orbital cache recovery
+on:
+  push:
+    branches: [c6-orbital-recovery-20261211]
+    paths: ['.github/workflows/c6-orbital-recovery.yml']
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Restore exact historic cache (read only)
+        uses: actions/cache/restore@v4
+        with:
+          path: .ephemeris-files
+          key: almas-swiss-asteroids-2026-v2-05a367a86b1f1b04647e036d380d7ac647adc866cfe83cc236fde2e6da30bde7
+          fail-on-cache-miss: true
+      - name: Verify two public orbital files and copy only matches
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p c6-recovered/ast0
+          for pair in 'se00433s.se1 479bc9383cc2a9b8fb26c2a67f67220a04bcc5c348ab8b77fbc42202d71a5849' 'se00042s.se1 6c6c9386934df4cad50fcb7a3ea60f530657202fdd710ffd8dfd66defdd50432'; do
+            read -r name expected <<< "$pair"
+            match=""
+            while IFS= read -r -d '' f; do
+              h=$(sha256sum "$f" | cut -d ' ' -f1)
+              if [[ "$h" == "$expected" ]]; then match="$f"; break; fi
+            done < <(find .ephemeris-files -type f -name "$name" -print0)
+            [[ -n "$match" ]] || { echo "No exact match: $name"; exit 1; }
+            cp -- "$match" "c6-recovered/ast0/$name"
+            echo "$expected  ast0/$name" >> c6-recovered/SHA256SUMS
+          done
+          (cd c6-recovered && sha256sum -c SHA256SUMS)
+      - name: Export verified public ephemeris data
+        uses: actions/upload-artifact@v4
+        with:
+          name: c6-exact-orbital-20261211
+          path: c6-recovered/
+          if-no-files-found: error
+          retention-days: 1
