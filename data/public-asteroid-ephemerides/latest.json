@@ -1,12 +1,12 @@
 {
   "schema_version": "1.2",
-  "reference_day_utc": "2026-12-12",
+  "reference_day_utc": "2026-12-13",
   "reference_time_utc": "09:00:00",
   "checked_days": [
-    "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
-  "created_at_utc": "2026-12-11T08:34:02.869263+00:00",
+  "created_at_utc": "2026-12-12T08:49:14.495027+00:00",
   "engine": "pyswisseph 2.10.03",
   "frame": "tropical geocentric apparent ecliptic of date (not topocentric)",
   "primary_ids": [
@@ -110,20 +110,20 @@
     "2847": {
       "name": "Parvati",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 238.67086131,
-          "latitude_deg": -0.54453505,
-          "distance_au": 2.8386325597,
-          "speed_deg_per_day": 0.58809854,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 239.25896314,
           "latitude_deg": -0.53465414,
           "distance_au": 2.8339320506,
           "speed_deg_per_day": 0.58810249,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 239.84706024,
+          "latitude_deg": -0.52472965,
+          "distance_au": 2.8291678044,
+          "speed_deg_per_day": 0.58808938,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -133,20 +133,20 @@
     "1170": {
       "name": "Siva",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 85.31183839,
-          "latitude_deg": 48.20278457,
-          "distance_au": 0.8258457283,
-          "speed_deg_per_day": -0.24668323,
-          "motion": "R",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 85.06407094,
           "latitude_deg": 48.25200339,
           "distance_au": 0.8270391348,
           "speed_deg_per_day": -0.24872416,
+          "motion": "R",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 84.81464906,
+          "latitude_deg": 48.28809323,
+          "distance_au": 0.8283464441,
+          "speed_deg_per_day": -0.24999218,
           "motion": "R",
           "flags_requested": 258,
           "flags_returned": 258
@@ -156,20 +156,20 @@
     "4227": {
       "name": "Kaali",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 95.07458116,
-          "latitude_deg": -3.41080403,
-          "distance_au": 1.2425304501,
-          "speed_deg_per_day": -0.22281006,
-          "motion": "R",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 94.84923303,
           "latitude_deg": -3.40264583,
           "distance_au": 1.2379116185,
           "speed_deg_per_day": -0.2278334,
+          "motion": "R",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 94.6190222,
+          "latitude_deg": -3.39362591,
+          "distance_au": 1.2335481547,
+          "speed_deg_per_day": -0.23253318,
           "motion": "R",
           "flags_requested": 258,
           "flags_returned": 258
@@ -179,20 +179,20 @@
     "3811": {
       "name": "Karma",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 264.81268794,
-          "latitude_deg": -7.21556176,
-          "distance_au": 3.7868694083,
-          "speed_deg_per_day": 0.41288761,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 265.22573162,
           "latitude_deg": -7.20483882,
           "distance_au": 3.7871355873,
           "speed_deg_per_day": 0.41319613,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 265.63907325,
+          "latitude_deg": -7.19430028,
+          "distance_au": 3.7872555156,
+          "speed_deg_per_day": 0.41348376,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -202,20 +202,20 @@
     "3": {
       "name": "Juno",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 315.18735565,
-          "latitude_deg": 2.98489425,
-          "distance_au": 2.8382488635,
-          "speed_deg_per_day": 0.39054834,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 315.57914674,
           "latitude_deg": 2.92419861,
           "distance_au": 2.8463170579,
           "speed_deg_per_day": 0.39302676,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 315.97339613,
+          "latitude_deg": 2.8638762,
+          "distance_au": 2.8542993627,
+          "speed_deg_per_day": 0.39546499,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -225,20 +225,20 @@
     "16": {
       "name": "Psyche",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 167.72075754,
-          "latitude_deg": -0.04922729,
-          "distance_au": 2.9542293659,
-          "speed_deg_per_day": 0.15253664,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 167.87109987,
           "latitude_deg": -0.03968354,
           "distance_au": 2.9406912644,
           "speed_deg_per_day": 0.14813812,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 168.01701431,
+          "latitude_deg": -0.03004992,
+          "distance_au": 2.9271585115,
+          "speed_deg_per_day": 0.14368125,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -248,20 +248,20 @@
     "433": {
       "name": "Eros",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 282.27309796,
-          "latitude_deg": -1.2669756,
-          "distance_au": 2.6415028625,
-          "speed_deg_per_day": 0.59008736,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 282.86316954,
           "latitude_deg": -1.2193556,
           "distance_au": 2.6462543386,
           "speed_deg_per_day": 0.59005556,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 283.45320756,
+          "latitude_deg": -1.17188269,
+          "distance_au": 2.6509132904,
+          "speed_deg_per_day": 0.59002055,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -271,20 +271,20 @@
     "42": {
       "name": "Isis",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 175.98702793,
-          "latitude_deg": 8.23835817,
-          "distance_au": 2.9077999584,
-          "speed_deg_per_day": 0.20861963,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 176.19380341,
           "latitude_deg": 8.2871827,
           "distance_au": 2.8929328089,
           "speed_deg_per_day": 0.20492204,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 176.3968483,
+          "latitude_deg": 8.33649212,
+          "distance_au": 2.8780420825,
+          "speed_deg_per_day": 0.20115955,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -294,20 +294,20 @@
     "1923": {
       "name": "Osiris",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 195.27679504,
-          "latitude_deg": -0.01117263,
-          "distance_au": 2.6407266352,
-          "speed_deg_per_day": 0.38406938,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 195.65966676,
           "latitude_deg": -0.03243644,
           "distance_au": 2.6297256016,
           "speed_deg_per_day": 0.38166656,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 196.04011302,
+          "latitude_deg": -0.05387819,
+          "distance_au": 2.6186629038,
+          "speed_deg_per_day": 0.37921873,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -317,20 +317,20 @@
     "1221": {
       "name": "Amor",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 7.50766439,
-          "latitude_deg": -8.55209833,
-          "distance_au": 2.2525209657,
-          "speed_deg_per_day": 0.03966119,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 7.55065101,
           "latitude_deg": -8.53296739,
           "distance_au": 2.2654075936,
           "speed_deg_per_day": 0.04630005,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 7.60023486,
+          "latitude_deg": -8.51372704,
+          "distance_au": 2.278347241,
+          "speed_deg_per_day": 0.05285631,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -340,20 +340,20 @@
     "1585": {
       "name": "Union",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 275.12985218,
-          "latitude_deg": 16.36249754,
-          "distance_au": 4.3243861357,
-          "speed_deg_per_day": 0.3389313,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 275.46910976,
           "latitude_deg": 16.31542086,
           "distance_au": 4.3261306483,
           "speed_deg_per_day": 0.33957919,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 275.80900225,
+          "latitude_deg": 16.26891393,
+          "distance_au": 4.3277089442,
+          "speed_deg_per_day": 0.34020123,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -363,20 +363,20 @@
     "447": {
       "name": "Valentine",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 254.19439883,
-          "latitude_deg": -0.03072758,
-          "distance_au": 4.0584545847,
-          "speed_deg_per_day": 0.38134811,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 254.57571065,
           "latitude_deg": -0.04212322,
           "distance_au": 4.056651339,
           "speed_deg_per_day": 0.38127176,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 254.95693477,
+          "latitude_deg": -0.0535298,
+          "distance_au": 4.054691838,
+          "speed_deg_per_day": 0.38117302,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -386,20 +386,20 @@
     "763": {
       "name": "Cupido",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 260.99583686,
-          "latitude_deg": -1.37716323,
-          "distance_au": 3.343293463,
-          "speed_deg_per_day": 0.48326704,
-          "motion": "D",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 261.47936975,
           "latitude_deg": -1.36522244,
           "distance_au": 3.3417790324,
           "speed_deg_per_day": 0.48379518,
+          "motion": "D",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 261.96341917,
+          "latitude_deg": -1.3532924,
+          "distance_au": 3.3401433037,
+          "speed_deg_per_day": 0.48429999,
           "motion": "D",
           "flags_requested": 258,
           "flags_returned": 258
@@ -409,20 +409,20 @@
     "399": {
       "name": "Persephone",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 35.53247781,
-          "latitude_deg": 15.31366239,
-          "distance_au": 2.4261606259,
-          "speed_deg_per_day": -0.08793723,
-          "motion": "R",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 35.44742445,
           "latitude_deg": 15.27457199,
           "distance_au": 2.4355415656,
           "speed_deg_per_day": -0.08216457,
+          "motion": "R",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 35.36816545,
+          "latitude_deg": 15.23445873,
+          "distance_au": 2.4451087966,
+          "speed_deg_per_day": -0.07635076,
           "motion": "R",
           "flags_requested": 258,
           "flags_returned": 258
@@ -432,20 +432,20 @@
     "6583": {
       "name": "Destinn",
       "positions": {
-        "2026-12-11": {
-          "longitude_deg": 97.23924526,
-          "latitude_deg": 8.33245345,
-          "distance_au": 1.4486860475,
-          "speed_deg_per_day": -0.20724732,
-          "motion": "R",
-          "flags_requested": 258,
-          "flags_returned": 258
-        },
         "2026-12-12": {
           "longitude_deg": 97.0297852,
           "latitude_deg": 8.31472176,
           "distance_au": 1.445162143,
           "speed_deg_per_day": -0.21162497,
+          "motion": "R",
+          "flags_requested": 258,
+          "flags_returned": 258
+        },
+        "2026-12-13": {
+          "longitude_deg": 96.81609189,
+          "latitude_deg": 8.29522482,
+          "distance_au": 1.4418974153,
+          "speed_deg_per_day": -0.21571197,
           "motion": "R",
           "flags_requested": 258,
           "flags_returned": 258
@@ -455,15 +455,6 @@
   },
   "planets": {
     "sun": {
-      "2026-12-11": {
-        "longitude_deg": 259.3239474,
-        "latitude_deg": -3.393e-05,
-        "distance_au": 0.9847573737,
-        "speed_deg_per_day": 1.01667702,
-        "motion": "D",
-        "flags_requested": 258,
-        "flags_returned": 258
-      },
       "2026-12-12": {
         "longitude_deg": 260.34072316,
         "latitude_deg": -4.02e-06,
@@ -472,18 +463,18 @@
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      }
-    },
-    "moon": {
-      "2026-12-11": {
-        "longitude_deg": 284.72158447,
-        "latitude_deg": -3.0992184,
-        "distance_au": 0.0027168391,
-        "speed_deg_per_day": 11.80297302,
+      },
+      "2026-12-13": {
+        "longitude_deg": 261.35767998,
+        "latitude_deg": 2.922e-05,
+        "distance_au": 0.9845242801,
+        "speed_deg_per_day": 1.01703939,
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      },
+      }
+    },
+    "moon": {
       "2026-12-12": {
         "longitude_deg": 296.51434833,
         "latitude_deg": -2.21275938,
@@ -492,18 +483,18 @@
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      }
-    },
-    "mercury": {
-      "2026-12-11": {
-        "longitude_deg": 247.64853983,
-        "latitude_deg": 0.30739658,
-        "distance_au": 1.3606518469,
-        "speed_deg_per_day": 1.53427462,
+      },
+      "2026-12-13": {
+        "longitude_deg": 308.32010581,
+        "latitude_deg": -1.22734543,
+        "distance_au": 0.0027046295,
+        "speed_deg_per_day": 11.83113926,
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      },
+      }
+    },
+    "mercury": {
       "2026-12-12": {
         "longitude_deg": 249.18433362,
         "latitude_deg": 0.18790496,
@@ -512,18 +503,18 @@
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      }
-    },
-    "venus": {
-      "2026-12-11": {
-        "longitude_deg": 214.96000196,
-        "latitude_deg": 2.55239314,
-        "distance_au": 0.4992370833,
-        "speed_deg_per_day": 0.7679196,
+      },
+      "2026-12-13": {
+        "longitude_deg": 250.72296576,
+        "latitude_deg": 0.06950799,
+        "distance_au": 1.3793966926,
+        "speed_deg_per_day": 1.53996711,
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      },
+      }
+    },
+    "venus": {
       "2026-12-12": {
         "longitude_deg": 215.73589606,
         "latitude_deg": 2.63102479,
@@ -532,18 +523,18 @@
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      }
-    },
-    "mars": {
-      "2026-12-11": {
-        "longitude_deg": 155.44227116,
-        "latitude_deg": 2.6070698,
-        "distance_au": 1.0868860057,
-        "speed_deg_per_day": 0.30237573,
+      },
+      "2026-12-13": {
+        "longitude_deg": 216.52732163,
+        "latitude_deg": 2.70520742,
+        "distance_au": 0.5137785975,
+        "speed_deg_per_day": 0.79898795,
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      },
+      }
+    },
+    "mars": {
       "2026-12-12": {
         "longitude_deg": 155.74091357,
         "latitude_deg": 2.63696729,
@@ -552,18 +543,18 @@
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      }
-    },
-    "jupiter": {
-      "2026-12-11": {
-        "longitude_deg": 147.02005499,
-        "latitude_deg": 0.84525148,
-        "distance_au": 4.8772334557,
-        "speed_deg_per_day": 0.00547126,
+      },
+      "2026-12-13": {
+        "longitude_deg": 156.03198872,
+        "latitude_deg": 2.66713186,
+        "distance_au": 1.0695294226,
+        "speed_deg_per_day": 0.28724152,
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      },
+      }
+    },
+    "jupiter": {
       "2026-12-12": {
         "longitude_deg": 147.02388385,
         "latitude_deg": 0.84941315,
@@ -572,18 +563,18 @@
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
+      },
+      "2026-12-13": {
+        "longitude_deg": 147.02442443,
+        "latitude_deg": 0.85357908,
+        "distance_au": 4.8483395992,
+        "speed_deg_per_day": -0.00110466,
+        "motion": "R",
+        "flags_requested": 258,
+        "flags_returned": 258
       }
     },
     "saturn": {
-      "2026-12-11": {
-        "longitude_deg": 7.93118062,
-        "latitude_deg": -2.54371759,
-        "distance_au": 9.052828079,
-        "speed_deg_per_day": 0.00072329,
-        "motion": "D",
-        "flags_requested": 258,
-        "flags_returned": 258
-      },
       "2026-12-12": {
         "longitude_deg": 7.93281849,
         "latitude_deg": -2.53948422,
@@ -592,18 +583,18 @@
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
+      },
+      "2026-12-13": {
+        "longitude_deg": 7.93628452,
+        "latitude_deg": -2.53523954,
+        "distance_au": 9.0844537652,
+        "speed_deg_per_day": 0.00437992,
+        "motion": "D",
+        "flags_requested": 258,
+        "flags_returned": 258
       }
     },
     "uranus": {
-      "2026-12-11": {
-        "longitude_deg": 63.03822324,
-        "latitude_deg": -0.14526677,
-        "distance_au": 18.481182484,
-        "speed_deg_per_day": -0.03982292,
-        "motion": "R",
-        "flags_requested": 258,
-        "flags_returned": 258
-      },
       "2026-12-12": {
         "longitude_deg": 62.99854324,
         "latitude_deg": -0.14506516,
@@ -612,18 +603,18 @@
         "motion": "R",
         "flags_requested": 258,
         "flags_returned": 258
-      }
-    },
-    "neptune": {
-      "2026-12-11": {
-        "longitude_deg": 1.61361427,
-        "latitude_deg": -1.39170043,
-        "distance_au": 29.6514300391,
-        "speed_deg_per_day": -0.00088896,
+      },
+      "2026-12-13": {
+        "longitude_deg": 62.95915966,
+        "latitude_deg": -0.14486112,
+        "distance_au": 18.4913464487,
+        "speed_deg_per_day": -0.03922988,
         "motion": "R",
         "flags_requested": 258,
         "flags_returned": 258
-      },
+      }
+    },
+    "neptune": {
       "2026-12-12": {
         "longitude_deg": 1.61301162,
         "latitude_deg": -1.39101876,
@@ -632,18 +623,18 @@
         "motion": "R",
         "flags_requested": 258,
         "flags_returned": 258
-      }
-    },
-    "pluto": {
-      "2026-12-11": {
-        "longitude_deg": 303.7917901,
-        "latitude_deg": -4.25369146,
-        "distance_au": 36.3538329933,
-        "speed_deg_per_day": 0.02430069,
+      },
+      "2026-12-13": {
+        "longitude_deg": 1.61298063,
+        "latitude_deg": -1.39033493,
+        "distance_au": 29.6854872716,
+        "speed_deg_per_day": 0.00025469,
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
-      },
+      }
+    },
+    "pluto": {
       "2026-12-12": {
         "longitude_deg": 303.81624752,
         "latitude_deg": -4.25360772,
@@ -652,23 +643,32 @@
         "motion": "D",
         "flags_requested": 258,
         "flags_returned": 258
+      },
+      "2026-12-13": {
+        "longitude_deg": 303.84101219,
+        "latitude_deg": -4.25354911,
+        "distance_au": 36.3789232432,
+        "speed_deg_per_day": 0.02491565,
+        "motion": "D",
+        "flags_requested": 258,
+        "flags_returned": 258
       }
     },
     "true_node": {
-      "2026-12-11": {
-        "longitude_deg": 322.39593955,
-        "latitude_deg": 0.0,
-        "distance_au": 0.0026841921,
-        "speed_deg_per_day": -0.12782405,
-        "motion": "R",
-        "flags_requested": 258,
-        "flags_returned": 258
-      },
       "2026-12-12": {
         "longitude_deg": 322.29181324,
         "latitude_deg": 0.0,
         "distance_au": 0.0026852603,
         "speed_deg_per_day": -0.08047891,
+        "motion": "R",
+        "flags_requested": 258,
+        "flags_returned": 258
+      },
+      "2026-12-13": {
+        "longitude_deg": 322.23366552,
+        "latitude_deg": 0.0,
+        "distance_au": 0.0026855151,
+        "speed_deg_per_day": -0.03705514,
         "motion": "R",
         "flags_requested": 258,
         "flags_returned": 258
@@ -680,20 +680,20 @@
     "name": "Chiron",
     "source_file": "seas_18.se1",
     "positions": {
-      "2026-12-11": {
-        "longitude_deg": 26.58271735,
-        "latitude_deg": 0.0809561,
-        "distance_au": 17.5905962394,
-        "speed_deg_per_day": -0.0237976,
-        "motion": "R",
-        "flags_requested": 258,
-        "flags_returned": 258
-      },
       "2026-12-12": {
         "longitude_deg": 26.55933284,
         "latitude_deg": 0.07962455,
         "distance_au": 17.6038769018,
         "speed_deg_per_day": -0.02297023,
+        "motion": "R",
+        "flags_requested": 258,
+        "flags_returned": 258
+      },
+      "2026-12-13": {
+        "longitude_deg": 26.53677912,
+        "latitude_deg": 0.07829438,
+        "distance_au": 17.6173398134,
+        "speed_deg_per_day": -0.02213589,
         "motion": "R",
         "flags_requested": 258,
         "flags_returned": 258
