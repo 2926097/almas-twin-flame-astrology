@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import configparser
 import json
 import re
 from pathlib import Path
@@ -121,6 +122,7 @@ REQUIRED_FILES = [
     "validation/holdouts/README.md",
     "validation/holdouts/manifest.json",
     "pyproject.toml",
+    "setup.cfg",
     "schemas/raw-input.schema.json",
     "schemas/aspect-policy.schema.json",
     "schemas/structural-policy-manifest.schema.json",
@@ -1252,16 +1254,23 @@ def main() -> int:
     if astronomy_complete_evidence.get("remaining_stages") != []:
         fail("astronomy complete evidence must close all golden stages")
 
-    if 'astronomy-moira = ["moira-astro==6.8.2"]' not in pyproject:
-        fail("pyproject must pin optional moira-astro 6.8.2 backend extra")
-    if 'publication-docx = ["python-docx==1.2.0"]' not in pyproject:
-        fail("pyproject must pin optional python-docx 1.2.0 publication extra")
-    if 'publication-pdf = ["pypdf==6.19.0"]' not in pyproject:
-        fail("pyproject must pin optional pypdf 6.19.0 publication extra")
-    if 'astronomy-validation = ["skyfield==1.55"]' not in pyproject:
-        fail("pyproject must pin optional skyfield 1.55 validation extra")
-    if 'schema-validation = ["jsonschema==4.26.0"]' not in pyproject:
-        fail("pyproject must pin jsonschema 4.26.0 validation extra")
+    if 'dynamic = ["optional-dependencies"]' not in pyproject:
+        fail("pyproject must load the optional extras from setuptools")
+    cfg = configparser.ConfigParser(interpolation=None)
+    cfg.read(ROOT / "setup.cfg", encoding="utf-8")
+    expected = {
+        "astronomy-moira": ["moira-astro==6.8.2"],
+        "publication-docx": ["python-docx==1.2.0"],
+        "publication-pdf": ["pypdf==6.19.0"],
+        "astronomy-validation": ["skyfield==1.55"],
+        "schema-validation": ["jsonschema==4.26.0"],
+        "astronomy-vedic": ["pyswisseph==2.10.3.2"],
+        "calculated-point-validation": ["pyswisseph==2.10.3.2", "pyerfa==2.0.1.5", "spiceypy==8.0.2"],
+    }
+    for extra, pins in expected.items():
+        actual = cfg.get("options.extras_require", extra, fallback="").split()
+        if actual != pins:
+            fail(f"setup.cfg must pin {extra} to {pins}")
 
     if structural_policy_manifest.get("almas_public_version") != version:
         fail("structural policy manifest version diverges from VERSION")
